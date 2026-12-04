@@ -27,16 +27,16 @@ module tt_um_sens_temp (
     // 1. BASE DE TIEMPOS (~400 kHz desde reloj de 25 MHz)
     // =========================================================================
     localparam [7:0] ADDR_READ = 8'h97;
-    reg [5:0] clk_cnt;
-    wire tick = (clk_cnt == 6'd61);
+    reg [6:0] clk_cnt;
+    wire tick = (clk_cnt == 7'd124);
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n)
-            clk_cnt <= 6'd0;
+            clk_cnt <= 7'd0;
         else if (tick)
-            clk_cnt <= 6'd0;
+            clk_cnt <= 7'd0;
         else
-            clk_cnt <= clk_cnt + 6'd1;
+            clk_cnt <= clk_cnt + 7'd1;
     end
 
     // =========================================================================
