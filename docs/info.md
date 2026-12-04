@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Se mide la temperatura a traves del sensor PMOD Temp02 y envia datos por protocolo I2C
 
 ## How to test
 
-Explain how to use your project
+Se conecta PMOD a puertos bidireccionales y energizado empieza medir la temperatura ambiente
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+PMODTMP2 Thermometer/Thermostat DigiKey 1286-1091-ND 
